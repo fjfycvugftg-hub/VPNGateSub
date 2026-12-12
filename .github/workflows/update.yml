@@ -12,7 +12,7 @@ on:
       countries:
         description: "Country code filter, e.g. JP,US (empty = all)"
         required: false
-        default: ""
+        default: "JP,US"
 
 permissions:
   contents: write
